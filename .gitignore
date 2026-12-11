@@ -1,0 +1,55 @@
+# General
+.DS_Store
+*~
+
+# Android Studio
+.idea/
+.gradle/
+local.properties
+*/out/
+build/
+*.iml
+*.iws
+*.ipr
+*.swp
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+
+# Eclipse
+.classpath
+.project
+
+# Proguard
+proguard/
+
+# Captures
+captures/
+
+# IntelliJ
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Mac
+.DS_Store
+
+# Keystore files (uncomment to commit)
+# app/*.jks
+# app/*.keystore
